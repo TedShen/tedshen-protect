@@ -107,6 +107,7 @@ draft: false
 
 - [雇主意外責任險和職災保險差在哪？](/posts/employer-liability-vs-occupational-accident-insurance/)：員工在工作中受傷時，公司依法要負的責任和保險怎麼分工。
 - [公共意外責任險哪些行業依法要保？](/posts/public-liability-insurance-required-industries/)：客人在店裡受傷、財物受損，是另一種責任，看你是哪一業、開在哪個縣市。
+- [員工人事資料怎麼保管才安全？](https://dev.tedshen.link/notes/employee-data-protection-small-business/)：上面「保險不能取代的事」的實際做法——帳號、設備和資料怎麼管，依數位發展部資通安全署〈中小企業基本資安防護指引〉整理成 10 件事（連到 Ted 的軟體接案站筆記）。
 
 ## 資料來源
 
