@@ -116,6 +116,7 @@ draft: false
 
 - [公共意外責任險哪些行業依法要保？](/posts/public-liability-insurance-required-industries/)：公共意外責任險保的是來店的客人等第三人，和本文說的員工職災是兩件事。
 - [員工個資外洩，公司要負什麼責任？](/posts/employee-data-breach-liability/)
+- [食品業者一定要保產品責任險嗎？](/posts/food-product-liability-insurance/)：產品責任險保的是消費者因產品受到的損害，員工在工作中受傷不歸它管，兩張保單要分開看。
 
 ## 資料來源
 

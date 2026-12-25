@@ -122,6 +122,7 @@ src/
 
 | 日期 | 作業內容 | 影響範圍 | 狀態 / 備註 |
 |---|---|---|---|
+| 2026-12-25 | SEO 每日改善：〈雇主意外責任險和職災保險差在哪？〉（已索引）「延伸閱讀」加第三條，連到〈食品業者一定要保產品責任險嗎？〉（本站曝光最多的一篇；28 天查詢「產品責任險」4 曝光 52 名、「產品責任險一定要保嗎」31 名）。內文、title、description 不變 | `src/content/posts/employer-liability-vs-occupational-accident-insurance.md` | 已完成（作業人：AI 助手，SEO 排程）。預期內部連結 1～3 週見效，2027-01-15 驗收 |
 | 2026-11-23 | 接上 Cloudflare Web Analytics：`consts.ts` 加 `CLOUDFLARE_BEACON_TOKEN`（Cloudflare 後台新增網站 protect.tedshen.link 取得），`Base.astro` 在 head 載入 beacon（審閱模式不載入；做法同 grow）。不用 cookie、不做跨站追蹤，用來看每頁來訪數與來源 | `src/consts.ts`、`src/layouts/Base.astro` | 已完成（作業人：AI 助手，Ted 11/23 要求）。`npm run build` 通過，部署後首頁 HTML 有 beacon |
 | 2026-11-23 | 安全性更新：astro 7.3.2 → 7.4.7＋`npm audit fix`（devalue、sharp、vite、zod 等間接相依），npm audit 由 high 6／moderate 2／low 1 變 0。都只在建置時用到，線上仍是純靜態 HTML。另把 §3 的登錄字號說明改成「公開」，和 `consts.ts` 現況一致 | `package.json`、`package-lock.json`、`MAINTAIN.md` | 已完成（作業人：AI 助手，Ted 11/23 同意升級並確認登錄字號以公開為準）。`npm run build` 通過，部署後線上文章頁正常 |
 | 2026-11-22 | 學 houseguide.ai 的技術做法：首頁 Person 加 knowsAbout（取自首頁資格列與服務說明）；sitemap 每頁加 lastmod（文章取 updatedDate／pubDate，首頁與列表取最新一篇，不用建置時間）；新增 `/version.json`（commit 編號與建置時間）。`public/llms.txt` 原本就有，未改 | `index.astro`、`astro.config.mjs`、`src/pages/version.json.ts` | 已完成（作業人：AI 助手，Ted 11/22 要求）。`npm run build` 通過，sitemap 7 頁都有 lastmod |
